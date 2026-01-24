@@ -47,18 +47,18 @@ export default function CTASection() {
 
           <SectionHeadingGroup className={'space-y-2 lg:space-y-4'}>
             <SectionHeading>
-              <span className={'block'}>Become One Of 10,000+ Member</span>
-              <span className={'block'}>of Our Global Community</span>
+              <span className={'block'}>
+                Be Part of the Rotatekey Global Network
+              </span>
             </SectionHeading>
 
             <p className='w-8/12 mx-auto text-xs text-center text-secondary-50 sm:text-sm md:text-base lg:text-lg xl:text-xl'>
-              Embrace a world of endless possibilities as you connect with
-              like-minded individuals who share a passion for exploration and
-              unique travel experiences. As a valued member, you&apos;ll have
-              exclusive access to a diverse range of homes, fostering
-              connections that transcend borders. Join Rotate Keys today and be
-              part of a growing community that believes in the power of shared
-              adventures and creating memories that last a lifetime.
+              Rotatekey brings together a growing community of users who believe
+              in smarter property usage and flexible living. Our platform gives
+              members access to a wide network of properties for exchange,
+              rental, and stays, supported by technology-driven security and
+              convenience. Join Rotatekey and experience the future of property
+              transactions.
             </p>
           </SectionHeadingGroup>
 

@@ -3022,3 +3022,32 @@ export const uploadedDocuments = [
     docLink: '/Land-Deed.pdf',
   },
 ];
+
+export const teams = [
+  {
+    id: crypto.randomUUID(),
+    name: 'Mr. Mahesh Kamale',
+    role: 'Founder',
+    image: '/teams/team-1.jpeg',
+  },
+  {
+    id: crypto.randomUUID(),
+    name: 'Miss Manasa Kamale',
+    role: 'General manager',
+    image: '/teams/team-2.jpeg',
+  },
+  {
+    id: crypto.randomUUID(),
+    name: 'Miss Shobhana R',
+    role: 'Project manager',
+    image:
+      'https://media.licdn.com/dms/image/v2/D5635AQELuiM2PQTYXw/profile-framedphoto-shrink_400_400/B56ZjduFUmHcAo-/0/1756066502215?e=1769832000&v=beta&t=eTHtid8H2FcoYGXKJHGyWDx0eTXqRtnSyCcruHCXhgw',
+  },
+  {
+    id: crypto.randomUUID(),
+    name: 'Mr. Abhijit Karmakar',
+    role: 'Developer',
+    image:
+      'https://scontent.fccu3-1.fna.fbcdn.net/v/t39.30808-6/281885825_1885956101795413_2686163502502764820_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hcsfvW-E0PYQ7kNvwFc7MpI&_nc_oc=AdlFlaywmZkoeHCa8zcUnrQzXOs8O2M8Nj_XXUztQlIdmeniW6ruGXXOyGdcCy9xGuI&_nc_zt=23&_nc_ht=scontent.fccu3-1.fna&_nc_gid=Q1WPydycDs2J0kGV5pB5yg&oh=00_Afra5BJxgUE3-nFb7YqOgKA_WehWnjF-XRUCkTB4m_FK8g&oe=697A0FC6',
+  },
+];

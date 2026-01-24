@@ -17,14 +17,17 @@ export default function AboutInfo() {
         </SectionHeading>
 
         <SectionDescription className={'text-muted-foreground'}>
-          Rotate Keys is not just a platform; it&apos;s a community of
+          {/* Rotate Keys is not just a platform; it&apos;s a community of
           like-minded individuals sharing the joy of exploration and discovery.
           Your dream house swap is just a click away. Rotate Keys is not just a
           platform; it&apos;s a community of like-minded individuals sharing the
           joy of exploration and discovery. Your dream house swap is just a
           click away.Rotate Keys is not just a platform; it&apos;s a community
           of like-minded individuals sharing the joy of exploration and
-          discovery. Your dream house swap is just a click away.
+          discovery. Your dream house swap is just a click away. */}
+          Rotate Keys is not just a platform, it&apos;s a community of
+          like-minded individuals sharing the joy of exploration and discovery.
+          Your dream house swap is just a click away.
         </SectionDescription>
       </SectionHeadingGroup>
     </SectionWrapper>
