@@ -23,8 +23,10 @@ export function useOAuthSignIn() {
 
     return signIn.authenticateWithRedirect({
       strategy,
-      redirectUrl: '/sign-in/sso-callback',
-      redirectUrlComplete: '/sign-up-sso-complete',
+      // redirectUrl: '/sign-in/sso-callback',
+      redirectUrl: '/sign-in/onboarding',
+      // redirectUrlComplete: '/sign-up-sso-complete',
+      redirectUrlComplete: '/onboarding',
 
       // continueSignUp: true,
       // continueSignIn: true,
@@ -77,11 +79,11 @@ export function useOAuthSignIn() {
       // for them using the OAuth information.
       console.log(
         'signIn.firstFactorVerification.status',
-        signIn.firstFactorVerification.status
+        signIn.firstFactorVerification.status,
       );
       console.log(
         'signIn.secondFactorVerification.status',
-        signIn.secondFactorVerification.status
+        signIn.secondFactorVerification.status,
       );
       // console.log(
       //   'signIn.secondFactorVerification.status',

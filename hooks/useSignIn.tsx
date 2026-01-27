@@ -73,14 +73,15 @@ export function useSignInForm() {
         router.replace('/sign-up', { locale });
         router.refresh();
       }
-    }
+    },
   );
 
   function signInWith(strategy: OAuthStrategy) {
     if (!isLoaded) return;
     return signIn.authenticateWithRedirect({
       strategy,
-      redirectUrl: '/sign-in/sso-callback',
+      // redirectUrl: '/sign-in/sso-callback',
+      redirectUrl: '/sign-in/onboarding',
       redirectUrlComplete: '/',
     });
   }
