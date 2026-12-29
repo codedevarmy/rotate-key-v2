@@ -81,12 +81,12 @@ export default function Footer() {
                     <PhoneCall className={'size-4 md:size-6'} />
                   </span>
                   <Link
-                    href={`tel:+91 12345-67890`}
+                    href={`tel:+917989525569`}
                     target='_blank'
                     className={
                       'block test-xs sm:text-sm group-hover:text-primary-500'
                     }>
-                    +91 12345-67890
+                    +91 79895-25569
                   </Link>
                 </div>
 
@@ -99,12 +99,12 @@ export default function Footer() {
                     <Mails className={'size-4 md:size-6'} />
                   </span>
                   <Link
-                    href={`mailto:rotatekey@gmail.com`}
+                    href={`mailto:info@rotatekey.com`}
                     target='_blank'
                     className={
                       'block test-xs sm:text-sm group-hover:text-primary-500'
                     }>
-                    rotatekey@gmail.com
+                    info@rotatekey.com
                   </Link>
                 </div>
 
@@ -145,7 +145,7 @@ export default function Footer() {
                           {link.title}
                         </Link>
                       </li>
-                    )
+                    ),
                   )}
                 </ul>
               </div>
@@ -154,8 +154,8 @@ export default function Footer() {
 
           <div className='flex justify-center'>
             <p className='text-sm font-bold text-tertiary-500'>
-              Copyright &copy; {new Date().getFullYear()} Rotate Keys. All Right
-              Reserved
+              Copyright &copy; {new Date().getFullYear()} Mahe Rotate Key Pvt.
+              Ltd. All Right Reserved.
             </p>
           </div>
         </div>

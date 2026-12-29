@@ -21,7 +21,7 @@ type Props = {
 
 export async function generateMetadata(
   { params }: Props,
-  parent: ResolvingMetadata
+  parent: ResolvingMetadata,
 ): Promise<Metadata> {
   // read route params
   const metaParam = await params;
@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
               className={
                 'text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold text-center'
               }>
-              Privacy Policy for Rotatekey
+              Privacy Policy for Mahe Rotatekey Pvt. Ltd.
             </h1>
           </CardTitle>
           <CardDescription>

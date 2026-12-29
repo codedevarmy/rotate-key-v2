@@ -25,9 +25,9 @@ export default function AboutInfo() {
           click away.Rotate Keys is not just a platform; it&apos;s a community
           of like-minded individuals sharing the joy of exploration and
           discovery. Your dream house swap is just a click away. */}
-          Rotate Keys is not just a platform, it&apos;s a community of
-          like-minded individuals sharing the joy of exploration and discovery.
-          Your dream house swap is just a click away.
+          <sup>Mahe </sup> Rotate Key is not just a platform, it&apos;s a
+          community of like-minded individuals sharing the joy of exploration
+          and discovery. Your dream house swap is just a click away.
         </SectionDescription>
       </SectionHeadingGroup>
     </SectionWrapper>

@@ -29,7 +29,7 @@ type Props = {
 
 export async function generateMetadata(
   { params }: Props,
-  parent: ResolvingMetadata
+  parent: ResolvingMetadata,
 ): Promise<Metadata> {
   // read route params
   const metaParam = await params;
@@ -61,7 +61,7 @@ export default function TermsAndConditionsPage() {
               className={
                 'text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold text-center'
               }>
-              Terms and Conditions for Rotatekey
+              Terms and Conditions for <small>Mahe Rotatekey Pvt. Ltd</small>
             </h1>
           </CardTitle>
           <CardDescription>
